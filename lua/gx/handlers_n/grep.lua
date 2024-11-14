@@ -8,7 +8,7 @@ end
 local match = function(line)
   return vim.fn.expand("<cword>")
 end
-local name = "grep current word"
+local name = "grep the current word"
 
 return {
   handler = handler,

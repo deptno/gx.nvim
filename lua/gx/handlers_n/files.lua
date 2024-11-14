@@ -8,7 +8,7 @@ end
 local match = function(line)
   return vim.fn.expand("<cword>")
 end
-local name = "find files including current word"
+local name = "find files including the current word"
 
 return {
   handler = handler,
