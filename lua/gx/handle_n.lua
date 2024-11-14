@@ -1,4 +1,4 @@
-local handlers = require('gx/n')
+local handlers = require("gx/n")
 
 local handle_n = function()
   local line = vim.api.nvim_get_current_line()

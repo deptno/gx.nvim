@@ -2,9 +2,9 @@ local function gx()
   local mode = vim.api.nvim_get_mode().mode
 
   if mode == "n" then
-    require('gx/handle_n')()
+    require("gx/handle_n")()
   elseif mode == "v" or mode == "V" then
-    require('gx/handle_v')()
+    require("gx/handle_v")()
   else
     -- call default handler
     vim.cmd("call netrw#BrowseX(netrw#GX(),netrw#CheckIfRemote(netrw#GX()))")
@@ -18,7 +18,7 @@ end
 --- add handler
 --- @param param Gx
 local function add(param)
-  if param.mode == 'n' then
+  if param.mode == "n" then
   end
 end
 local function setup()

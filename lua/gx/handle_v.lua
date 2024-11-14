@@ -1,6 +1,6 @@
 local get_visual_selection = require("gx/lib/get_visual_selection")
 local get_visual_selection_text = require("gx/lib/get_visual_selection_text")
-local handlers = require('gx/v')
+local handlers = require("gx/v")
 
 local handle_v = function()
   local range = get_visual_selection()
