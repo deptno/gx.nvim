@@ -1,3 +1,5 @@
+local config = require("gx/config")
+
 local function gx()
   local mode = vim.api.nvim_get_mode().mode
 
@@ -21,7 +23,9 @@ local function add(param)
   if param.mode == "n" then
   end
 end
-local function setup()
+local function setup(params)
+  config.set(params or {})
+
   -- disable default handler
   vim.g.netrw_nogx = 1
 
